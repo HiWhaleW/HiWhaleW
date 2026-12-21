@@ -1,77 +1,144 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
-  <title id="title">Yujingwen OS Clear Light launch animation</title>
-  <desc id="desc">Animated terminal introduction that links to Yujingwen's portfolio</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="1080" height="360" viewBox="0 0 1080 360" role="img" aria-labelledby="title description">
+  <title id="title">Yujingwen OS · AI Product Manager</title>
+  <desc id="description">A blue pixel whale leaps over the sea beside a terminal. Open Yujingwen's portfolio.</desc>
   <style>
-    :root { color-scheme: light; }
-    .window { fill: #f8fafb; stroke: #d8e0e7; stroke-width: 2; }
-    .bar { fill: #f1f4f6; }
-    .divider { stroke: #d8e0e7; stroke-width: 1; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
-    .title { fill: #526273; font-size: 18px; font-weight: 700; }
-    .meta { fill: #9aa7b3; font-size: 12px; letter-spacing: .8px; }
-    .line { opacity: 0; animation: reveal 8s ease-in-out infinite; }
-    .l1 { animation-delay: .15s; }
-    .l2 { animation-delay: .48s; }
-    .l3 { animation-delay: .81s; }
-    .l4 { animation-delay: 1.14s; }
-    .l5 { animation-delay: 1.47s; }
-    .l6 { animation-delay: 1.80s; }
-    .l7 { animation-delay: 2.13s; }
-    .l8 { animation-delay: 2.46s; }
-    .body { fill: #566573; font-size: 16px; }
-    .prompt { fill: #3478c9; font-size: 16px; font-weight: 700; }
-    .ok { fill: #4aa176; font-weight: 700; }
-    .accent { fill: #7b5b19; }
-    .ready { fill: #3478c9; font-size: 17px; font-weight: 700; opacity: 0; animation: ready 8s ease-in-out infinite; }
-    .cta { fill: #526273; font-size: 14px; letter-spacing: 1.8px; opacity: 0; animation: cta 8s ease-in-out infinite; }
-    .arrow { fill: #3478c9; font-size: 22px; opacity: 0; animation: arrow 1.4s ease-in-out infinite; animation-delay: 3.9s; }
-    .cursor { fill: #3478c9; animation: blink .85s steps(1) infinite; }
-    @keyframes reveal {
-      0%, 5% { opacity: 0; transform: translateY(5px); }
-      10%, 77% { opacity: 1; transform: translateY(0); }
-      88%, 100% { opacity: 0; transform: translateY(-2px); }
+    .chrome { fill: #f4f8fe }
+    .edge { stroke: #c6d7ee }
+    .ink { fill: #102d58 }
+    .caption { fill: #46628b }
+    .blue { fill: #185acd }
+    .left { stop-color: #f2f8ff }
+    .zenith { stop-color: #8ecaff }
+    .horizon { stop-color: #e1f5ff }
+    .cloud { color: #fff }
+    .far { fill: #a3ccf6 }
+    .near { fill: #71adeb }
+    .water { fill: #4488e2 }
+    .wave { fill: #2264c9 }
+    .foam { fill: #98efff }
+    .star { color: #ffae20 }
+    .mono { font-family: 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace }
+    .sans { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif }
+    @media (prefers-color-scheme: dark) {
+      .chrome { fill: #101e37 }
+      .edge { stroke: #314462 }
+      .ink { fill: #f3f8ff }
+      .caption { fill: #bad1f4 }
+      .blue { fill: #83c8ff }
+      .left { stop-color: #0d1b35 }
+      .zenith { stop-color: #163466 }
+      .horizon { stop-color: #7153a1 }
+      .cloud { color: #b4a3ed }
+      .far { fill: #554893 }
+      .near { fill: #363e89 }
+      .water { fill: #164591 }
+      .wave { fill: #10306b }
+      .foam { fill: #4ca7f4 }
+      .star { color: #ffde78 }
     }
-    @keyframes ready {
-      0%, 42% { opacity: 0; transform: translateY(5px); }
-      48%, 82% { opacity: 1; transform: translateY(0); }
-      92%, 100% { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .float { animation: swim 5s ease-in-out infinite }
+      .twinkle { animation: glint 3s ease-in-out infinite alternate }
+      .cursor { animation: flash 1.3s steps(2, end) infinite }
+      .trail { animation: drift 7s ease-in-out infinite alternate }
+      .prompt { animation: boot .8s ease-out }
     }
-    @keyframes cta {
-      0%, 50% { opacity: 0; }
-      57%, 84% { opacity: 1; }
-      92%, 100% { opacity: 0; }
-    }
-    @keyframes arrow {
-      0%, 100% { opacity: .35; transform: translateX(0); }
-      50% { opacity: 1; transform: translateX(7px); }
-    }
-    @keyframes blink { 0%, 48% { opacity: 1; } 49%, 100% { opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) {
-      .line, .ready, .cta, .arrow, .cursor { animation: none; opacity: 1; }
-    }
+    @keyframes swim { 0%, 100% { transform: translateY(3px) } 50% { transform: translateY(-8px) } }
+    @keyframes glint { from { opacity: .4 } to { opacity: 1 } }
+    @keyframes flash { 50% { opacity: .15 } }
+    @keyframes drift { to { transform: translateX(16px) } }
+    @keyframes boot { from { opacity: .35; transform: translateX(-8px) } }
   </style>
 
-  <rect class="window" x="1" y="1" width="998" height="518" rx="18"/>
-  <path class="bar" d="M19 2h962a18 18 0 0 1 18 18v31H1V20A18 18 0 0 1 19 2z"/>
-  <line class="divider" x1="1" y1="52" x2="999" y2="52"/>
-  <circle cx="24" cy="27" r="7" fill="#ef6461"/>
-  <circle cx="47" cy="27" r="7" fill="#efbd4e"/>
-  <circle cx="70" cy="27" r="7" fill="#55b96f"/>
-  <text class="mono meta" x="500" y="31" text-anchor="middle">yujingwen@yjw-mac — HiWhaleW — 100×30</text>
+  <defs>
+    <clipPath id="window"><rect x="1" y="1" width="1078" height="358" rx="18"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop class="zenith"/><stop offset="1" class="horizon"/>
+    </linearGradient>
+    <linearGradient id="mist">
+      <stop class="left" offset=".29"/>
+      <stop class="left" offset=".43" stop-opacity=".91"/>
+      <stop class="left" offset=".64" stop-opacity="0"/>
+    </linearGradient>
+    <path id="spark" fill="currentColor" d="M-2-11h4v6h3v3h6v4H5v3H2v6h-4V5h-3V2h-6v-4h6v-3h3Z"/>
+    <path id="cloud" fill="currentColor" d="M0 0v-5h10v-6h14v-8h8v-8h12v-7h22v6h10v8h7v6h15v5h9v5h18v4Z"/>
+  </defs>
 
-  <text class="mono title line l1" x="54" y="93">yujingwen OS v2.0.0 — Clear Light</text>
+  <g clip-path="url(#window)">
+    <path fill="url(#sky)" d="M0 44H1080V299H0Z"/>
+    <g class="cloud">
+      <use xlink:href="#cloud" transform="translate(441 150) scale(1.1)" opacity=".58"/>
+      <use xlink:href="#cloud" transform="translate(851 101) scale(.7)" opacity=".58"/>
+      <use xlink:href="#cloud" transform="translate(951 200) scale(1.85)" opacity=".8"/>
+      <use xlink:href="#cloud" transform="translate(437 235) scale(1.55)" opacity=".9"/>
+      <path fill="currentColor" opacity=".75" d="M949 210h73v5h-73zM1031 210h27v5h-27zM498 158h95v4h-95z"/>
+    </g>
+    <g shape-rendering="crispEdges">
+      <!-- Islands and narrow bands of reflected light. -->
+      <path class="far" d="M345 295v-62h100v12h52v7h25v9h41v8h22v5h36v7h39v7h63v7ZM898 295v-9h27v-8h24v-8h16v-13h12v-7h18v-8h15v-7h33v-12h37v72Z"/>
+      <path class="near" d="M382 298v-35h82v6h25v6h50v8h24v6h39v9ZM952 298v-8h29v-6h20v-9h29v-7h13v-8h37v38Z"/>
+      <path class="water" d="M0 294h1080v66H0Z"/>
+      <path class="foam" d="M0 294h1080v6H0ZM543 304h107v5H543zM662 304h20v5h-20zM890 305h63v4h-63zM979 314h74v4h-74z"/>
+      <path class="wave" d="M301 330h206v-6h69v6h55v10h90v8h47v12H301ZM815 360v-6h36v-7h47v-9h55v-6h27v-6h53v-5h47v39Z"/>
+      <path fill="#fff" opacity=".95" d="M634 300v-5h34v-7h20v-5h10v5h14v5h88v-5h25v-6h18v-6h11v10h-6v5h22v5h42v4ZM632 278h9v6h-9zM864 275h10v7h-10zM881 267h6v6h-6zM661 280h12v6h-12z"/>
+      <g class="trail">
+        <path class="foam" d="M453 316h74v5h-74zM600 328h36v4h-36zM660 320h75v5h-75zM753 320h14v5h-14zM702 310h119v4H702zM802 331h60v5h-60zM783 331h10v5h-10zM740 341h28v4h-28zM941 342h37v4h-37zM1016 329h26v4h-26zM840 312h41v4h-41z"/>
+        <path fill="#fff" d="M555 315h32v4h-32zM825 303h51v4h-51zM692 332h23v4h-23zM725 332h37v4h-37zM773 320h56v4h-56zM920 318h17v4h-17z"/>
+      </g>
+    </g>
+    <path fill="url(#mist)" d="M0 44h1080v316H0Z"/>
 
-  <text class="mono body line l2" x="54" y="126">[ <tspan class="ok">OK</tspan> ] 加载产品内核 decision-core.ai</text>
-  <text class="mono body line l3" x="54" y="157">[ <tspan class="ok">OK</tspan> ] 挂载 /technology  技术理解</text>
-  <text class="mono body line l4" x="54" y="188">[ <tspan class="ok">OK</tspan> ] 挂载 /users       用户洞察</text>
-  <text class="mono body line l5" x="54" y="219">[ <tspan class="ok">OK</tspan> ] 挂载 /business    商业判断</text>
+    <g class="star">
+      <use xlink:href="#spark" transform="translate(587 188) scale(1.36)"/>
+      <use xlink:href="#spark" transform="translate(861 105) scale(.85)"/>
+      <use xlink:href="#spark" transform="translate(966 226) scale(1.15)"/>
+    </g>
+    <g class="twinkle" color="#fff">
+      <use xlink:href="#spark" transform="translate(629 115) scale(.86)"/>
+      <use xlink:href="#spark" transform="translate(1014 97) scale(1.1)"/>
+      <use xlink:href="#spark" transform="translate(891 244) scale(.85)"/>
+      <path fill="#fff" d="M556 174h6v6h-6zM977 119h7v7h-7zM818 79h6v6h-6zM608 240h8v8h-8z"/>
+    </g>
 
-  <text class="mono prompt line l6" x="54" y="267">yujingwen@yjw-mac ~ % <tspan class="body">whoami</tspan></text>
-  <text class="mono body line l7" x="54" y="298">俞婧雯 · AI Product Manager</text>
+    <!-- A hand-drawn pixel whale. Keep the figure visible without animation. -->
+    <g class="float">
+      <g transform="translate(622 113) scale(4.8)" shape-rendering="crispEdges">
+        <path fill="#1355b5" d="M0 18v-5h1v-3h2V8h2V6h3V4h4V3h5V2h12v1h6v1h4v2h4v2h3v2h3v2h3v1h3v1h3v-1h2v-2h1v-1h-3V9h-2V7h-1V5h-1V1h5v1h3v2h2v2h1V4h2V2h3V1h5v4h-1v2h-2v2h-3v1h-3v5h-1v3h-2v3h-2v2h-3v2h-4v2h-4v2h-5v2h-5v1h-5v1H15v-1h-4v-1H8v-2H5v-2H3v-2H2v-3H1v-4Z"/>
+        <path fill="#287dea" d="M0 18v-5h1v-3h2V8h2V6h3V4h4V3h5V2h12v1h6v1h4v2h4v2h3v2h3v2h3v1h3v1h3v-1h2v-2h1v-1h-3V9h-2V7h-1V5h-1V1h5v1h3v2h2v2h1V4h2V2h3V1h5v4h-2v2h-3v1h-4v2h-2v3h-1v2h-2v2h-3v1h-5v1h-6v1H32v2H22v1H9v-1H2v-2H1v-2Z"/>
+        <path fill="#52acff" d="M0 17v-4h1v-3h2V8h2V6h3V4h4V3h5V2h12v1h6v1h4v2h4v2h3v2h-5V9h-4V8h-7V7H15v1h-5v1H7v2H4v3H2v3ZM54 1h5v1h3v2h-4V3h-4ZM66 5V4h1V2h3V1h5v2h-5v1h-2v1Z"/>
+        <path fill="#a8e7ff" d="M7 7V6h2V5h5V4h7v1h-6v1h-5v1ZM23 4h4v1h-4Z"/>
+        <path fill="#72c8ff" d="M32 11h3v2h-3zM38 13h2v2h-2zM43 15h2v1h-2zM35 16h1v1h-1zM28 10h1v1h-1z"/>
+        <path fill="#a2d8ff" d="M1 21h3v1h8v1h9v1h17v-1h9v-1h6v-1h5v-1h3v2h-3v2h-4v2h-4v2h-5v2h-5v2h-5v1H15v-1h-4v-1H8v-2H5v-2H3v-2H2v-3H1Z"/>
+        <path fill="#f6fcff" d="M1 21h3v1h8v1h8v1h9v2h7v2h-3v2h-5v1H12v-1H9v-1H5v-2H3v-2H2v-3H1Z"/>
+        <path fill="#daefff" d="M9 24h1v3h1v2h-1v-1H9zM15 25h1v3h1v2h-1v-1h-1zM21 26h1v3h1v2h-1v-1h-1z"/>
+        <path fill="#123468" d="M1 20h3v1h5v-1h2v-1h1v2h-2v1H3v-1H1ZM15 15h1v-1h3v1h1v4h-1v1h-3v-1h-1Z"/>
+        <path fill="#fff" d="M16 15h2v2h-2z"/>
+        <path fill="#ffabb8" d="M20 20h4v2h-4z"/>
+        <path fill="#0b469d" d="M30 22h7v2h3v2h3v2h3v2h2v2h-4v1h-6v-1h-3v-1h-3v-2h-2v-3h-1v-3h1Z"/>
+        <path fill="#236bd7" d="M29 21h7v2h3v2h3v2h2v2h2v1h-7v-1h-3v-1h-3v-2h-2v-2h-2Z"/>
+        <path fill="#e1f7ff" d="M20 0v-3h-2v-1h-2v-2h3v1h2v2h1v3ZM23-2v-3h1v-2h2v-1h4v2h-4v2h-1v2ZM12-4h2v2h-2zM31-5h2v2h-2z"/>
+      </g>
+    </g>
 
-  <text class="mono prompt line l8" x="54" y="346">yujingwen@yjw-mac ~ % <tspan class="body">open yujingwen.os</tspan></text>
+    <path class="chrome" d="M0 0h1080v46H0Z"/>
+    <path class="edge" d="M0 46h1080"/>
+    <circle cx="27" cy="23" r="7" fill="#ff7165"/>
+    <circle cx="51" cy="23" r="7" fill="#ffbe45"/>
+    <circle cx="75" cy="23" r="7" fill="#39c787"/>
+    <text class="mono caption" x="540" y="29" text-anchor="middle" font-size="17" font-weight="600">Yujingwen OS  ·  ~/portfolio</text>
 
-  <text class="mono ready" x="54" y="389">SYSTEM READY</text>
-  <text class="mono cta" x="500" y="448" text-anchor="middle">CLICK TO LAUNCH · HiWhaleW</text>
-  <text class="mono arrow" x="500" y="483" text-anchor="middle">→</text>
+    <g class="prompt">
+      <text class="mono blue" font-size="23" font-weight="600" x="56" y="105">~ $ <tspan class="caption">whoami</tspan></text>
+    </g>
+    <text class="sans ink" x="52" y="182" font-size="78" letter-spacing="-3" font-weight="700">Yujingwen</text>
+    <text class="mono blue" x="56" y="232" font-size="32" font-weight="600">AI Product Manager</text>
+    <path class="blue cursor" d="M415 207h15v30h-15Z"/>
+    <g transform="translate(56 266)">
+      <rect width="258" height="56" rx="12" fill="#185acd"/>
+      <text class="sans" x="22" y="36" font-size="24" font-weight="600" fill="white">Open portfolio</text>
+      <path d="M214 36l16-16m-15 0h15v15" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1078" height="358" rx="18" class="edge" fill="none" stroke-width="2"/>
 </svg>

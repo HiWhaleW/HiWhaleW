@@ -1,57 +1,44 @@
-<a id="english"></a>
+[![Yujingwen OS · AI Product Manager · Open my portfolio](./assets/portfolio-launch.svg)](https://hiwhalew.github.io/)
 
-# Hi, I'm Yujingwen 👋
+<p align="center">
+  <a href="./README.zh-CN.md">中文</a> · <a href="https://hiwhalew.github.io/">Portfolio</a> · <a href="https://www.xiaohongshu.com/user/profile/59df384cb1da144c14b674fd">Xiaohongshu</a> · <a href="mailto:whale980728@gmail.com">Email</a>
+</p>
 
-[![Click to launch Yujingwen OS](https://raw.githubusercontent.com/HiWhaleW/HiWhaleW/main/assets/portfolio-launch.svg)](https://hiwhalew.github.io/)
+**Hi, I’m Yujingwen (俞婧雯).** I’m an AI product manager with a background in embedded software. I build tools that help teams turn interviews into product specs and test AI models on real tasks.
 
-<p align="center"><sub>Click the Clear Light terminal to launch my personal website</sub></p>
+## Selected projects
 
-I moved from embedded software engineering into AI product management.  
-I build AI products.  
-I also create tools and reusable skills that turn complex technical context into clearer product decisions.  
-Engineering is not the destination for me.  
-It is the lens I use to understand systems and make better product choices.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://dsh-toolbox.lisongyang0130.chatgpt.site/"><img src="https://raw.githubusercontent.com/HiWhaleW/dsh-toolbox/main/docs/assets/dsh-switchboard-gui.png" width="100%" alt="DSH Switchboard showing plugin health and a pending change"></a>
+      <p><strong><a href="https://github.com/HiWhaleW/dsh-toolbox">DSH Toolbox</a></strong></p>
+      <p>Four local plugins for DeepSeek Harness. Turn interviews into reports and preview plugin changes.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/HiWhaleW/evalhub#五分钟安装"><img src="https://raw.githubusercontent.com/HiWhaleW/evalhub/main/docs/assets/evalhub-product-overview.jpg" width="100%" alt="EvalHub comparing model responses on a sample customer support dataset"></a>
+      <p><strong><a href="https://github.com/HiWhaleW/evalhub">EvalHub</a></strong></p>
+      <p>Blind-test 2–8 text models on your own cases. Compare the answers, response times, and estimated costs.</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://dsh-toolbox.lisongyang0130.chatgpt.site/"><strong>Online demo&nbsp;↗</strong></a></td>
+    <td align="center"><a href="https://github.com/HiWhaleW/evalhub#五分钟安装"><strong>Run locally&nbsp;↗</strong></a></td>
+  </tr>
+</table>
 
-🌐 [Website](https://hiwhalew.github.io/) · 📕 [Xiaohongshu](https://www.xiaohongshu.com/user/profile/59df384cb1da144c14b674fd) · ✉️ [Email](mailto:whale980728@gmail.com)
+- **[Agent Skills](https://github.com/HiWhaleW/skill)** · Four skills for Codex and Claude Code. [From research to a product spec](https://github.com/HiWhaleW/skill#composed-workflows).
+- **[Notch Relay](https://github.com/HiWhaleW/notch-relay)** · Track Codex and Claude Code tasks in the macOS menu bar. [Run the prototype](https://github.com/HiWhaleW/notch-relay#五分钟本地运行).
 
----
+## Writing in Chinese
 
-## ⭐ Featured projects
+- [How to manage the 14 skills in DeepSeek Harness after they load](https://mp.weixin.qq.com/s/R76C8rv9Os-jTAMte2NX_w)
+- [What will people pay for when AI image generation is free to try?](https://mp.weixin.qq.com/s/GRo20YqO6NN5X82R_mkvzQ)
+- [How Oura turns a daily score into a change in behavior](https://mp.weixin.qq.com/s/l5s3kJesJn5KwwfNpEguMw)
+- [Why Second Me struggles to get to know a new user](https://mp.weixin.qq.com/s/E-ivJHHaF16hEqJ8tVb3fg)
 
-Products and tools built through an engineering and product lens.
+## About me
 
-🧰 [**dsh-toolbox**](https://github.com/HiWhaleW/dsh-toolbox)  
-Local-first DeepSeek Harness plugins for product research.  
-Includes context routing and plugin preflight.  
-Also includes compatibility monitoring.
+I have a master’s degree in electronics and am listed first on two patents.
 
-🧩 [**skill**](https://github.com/HiWhaleW/skill)  
-Reusable AI agent skills.  
-Includes workflows and supporting resources.
-
-🧪 [**evalhub**](https://github.com/HiWhaleW/evalhub)  
-Source-available and self-hosted workspace for comparing 2–8 AI models.  
-Supports BYOK and local evaluation.  
-Also supports human review and CSV reports.
-
----
-
-## ✍️ Writing
-
-I write about AI products through an engineering and product lens.
-
-- [拆解 DeepSeek Harness 的 14 个 Skill：加载只是开始，治理才是难题](https://mp.weixin.qq.com/s/R76C8rv9Os-jTAMte2NX_w)
-- [当图片生成可以免费体验，AI 图像产品还能靠什么收费？](https://mp.weixin.qq.com/s/GRo20YqO6NN5X82R_mkvzQ)
-- [智能戒指不是小号手表：Oura 如何用身体分数改变用户行为](https://mp.weixin.qq.com/s/l5s3kJesJn5KwwfNpEguMw)
-- [Second Me 为什么很难成为大众产品：AI 分身困在 Context 冷启动里](https://mp.weixin.qq.com/s/E-ivJHHaF16hEqJ8tVb3fg)
-
----
-
-## About
-
-- AI Product Manager
-- Former embedded software engineer
-- Master's degree in Electronics
-- Two patents as first author
-
----
+Has a test case ever changed which model you chose? [I’d love to hear about it.](mailto:whale980728@gmail.com)
